@@ -1,6 +1,6 @@
 ### Hi, I'm Cameron
 
-I build products end to end and check that they actually work. AI coding agents do most of the typing. I write the specs, make the calls, and test the results against real data.
+I'm a product manager who ships code, at work and on my own projects.
 
 Most of my time goes into [Gielinor Gains](https://www.gielinorgains.com), a trading tool for Old School RuneScape that I build and run on my own. About 250 people paid for it before I made it free. The code is private, but I write up what I test, including the ideas that didn't work, on its [research](https://www.gielinorgains.com/research) page.
 
