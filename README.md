@@ -12,7 +12,7 @@ Small, tested tools I pulled out of my own projects. Most have a demo you can tr
 | --- | --- | --- |
 | [css-twins](https://github.com/cameronspears/css-twins) | Finds near-copies in your CSS: animations that do the same thing, timings a few ms apart, buttons that are almost the same. | [Demo](https://cameronspears.github.io/css-twins/demo/) |
 | [vitest-touched](https://github.com/cameronspears/vitest-touched) | Runs only the Vitest tests a change could break. On the project it came from, the CI test step went from about 90 seconds to 37. | [Demo](https://cameronspears.github.io/vitest-touched/demo/) |
-| [tiny-web-push](https://github.com/cameronspears/tiny-web-push) | Sends Web Push notifications with no dependencies, from Node, Deno, Bun or the edge. | |
+| [tiny-web-push](https://github.com/cameronspears/tiny-web-push) | Sends Web Push notifications with no dependencies, from Node, Deno, Bun or the edge. | [Demo](https://tiny-web-push.vercel.app) |
 | [glide-scroll](https://github.com/cameronspears/glide-scroll) | Smooth mouse-wheel scrolling that keeps every frame cheap. About 1.2 KB. | [Demo](https://cameronspears.github.io/glide-scroll/demo/) |
 | [tooltip-turn](https://github.com/cameronspears/tooltip-turn) | One tooltip at a time, like on a Mac: the first waits, the next opens at once. | [Demo](https://cameronspears.github.io/tooltip-turn/demo/) |
 | [voxel-sprites](https://github.com/cameronspears/voxel-sprites) | Turns block models into hand-shaded pixel-art sprites, from every angle. | [Demo](https://cameronspears.github.io/voxel-sprites/demo/) |
