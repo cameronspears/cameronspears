@@ -13,13 +13,13 @@ Below is most of what I've made. Nearly everything has something you can try in 
 <td width="50%" valign="top">
 <a href="https://www.gielinorgains.com"><img src="img/gielinor-gains.jpg" alt="Gielinor Gains: today's best Grand Exchange flips with expected profit and chance"></a>
 <br><b><a href="https://www.gielinorgains.com">Gielinor Gains</a></b><br>
-A trading tool for Old School RuneScape that I build and run on my own. About 250 people paid for it before I made it free. I write up every test, including the ideas that didn't work, on its <a href="https://www.gielinorgains.com/research">research</a> page.
+A trading tool for Old School RuneScape that I build and run on my own. About 250 people paid for it before I made it free. It grades its own odds against players' real trades: on 410 it had never seen, it said 38% and 42% made money. I write up every test, including the ideas that didn't work, on its <a href="https://www.gielinorgains.com/research">research</a> page.
 <br><a href="https://www.gielinorgains.com">Try it</a> · <a href="https://github.com/cameronspears/gielinor-gains-plugin">RuneLite plugin</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/weft"><img src="img/weft.jpg" alt="Chart: agent turns to land every task. At 48 agents, plain git takes 969 turns and weft takes 228."></a>
 <br><b><a href="https://github.com/cameronspears/weft">weft</a></b><br>
-Git for many AI agents working on one repo at once. It merges by function, renames safely and lands work in batches. With 48 real Claude Code agents, it took 76% fewer turns and cut the cost in half.
+Git for many AI agents working on one repo at once. It merges by function, renames safely and lands work in batches. With 48 real Claude Code agents it took 76% fewer turns. On 14,864 merge cases it made 1 quiet mistake, where Mergiraf made 74 and Weave 265.
 <br><a href="https://github.com/cameronspears/weft">Code</a>
 </td>
 </tr>
@@ -27,13 +27,13 @@ Git for many AI agents working on one repo at once. It merges by function, renam
 <td width="50%" valign="top">
 <a href="https://acrossfile.com"><img src="img/across.jpg" alt="Across: drop a file here to send it straight to another browser"></a>
 <br><b><a href="https://github.com/cameronspears/across">Across</a></b><br>
-Send a file straight from one browser to another, encrypted end to end. No account, nothing stored.
+Send a file straight from one browser to another. Say six letters across the room: four of them never leave your browsers, so not even the server can guess the code. No account, nothing stored.
 <br><a href="https://acrossfile.com">Try it</a> · <a href="https://github.com/cameronspears/across">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/latent"><img src="img/latent.jpg" alt="Latent's darkroom: frame 5 of 12 developing in Cuban Neg 400"></a>
 <br><b><a href="https://github.com/cameronspears/latent">Latent</a></b><br>
-Turns a 2014 Sony camera into a film camera: load a film, shoot the roll, develop it later. Its chip can't even divide, but a photo now develops in 6 seconds, down from 41.
+Turns a 2014 Sony camera into a film camera: load a film, shoot the roll, develop it later. Its chip can't even divide, so it borrows the camera's own imaging hardware: a photo develops in about 7 seconds, down from 41.
 <br><a href="https://github.com/cameronspears/latent">Code</a>
 </td>
 </tr>
@@ -41,13 +41,13 @@ Turns a 2014 Sony camera into a film camera: load a film, shoot the roll, develo
 <td width="50%" valign="top">
 <a href="https://cameronspears.github.io/rubber-band-gp/"><img src="img/rubber-band-gp.jpg" alt="A dropped rubber band turned into a figure-eight race circuit on grass"></a>
 <br><b><a href="https://github.com/cameronspears/rubber-band-gp">Rubber Band GP</a></b><br>
-Drop a rubber band and race the shape it lands in. A physics-simulated latex band becomes a Formula 1 circuit, bridges and all. One HTML file.
+Drop a rubber band and race the shape it lands in. The band is simulated as real latex and becomes a Formula 1 circuit, with bridges built to highway manuals. Braking from 334 km/h at Monza takes 118 m; Brembo measured 117 on the real car.
 <br><a href="https://cameronspears.github.io/rubber-band-gp/">Play it</a> · <a href="https://github.com/cameronspears/rubber-band-gp">Code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/pria-5"><img src="img/pria-5.jpg" alt="Pria 5, a small white and orange two-way speaker"></a>
 <br><b><a href="https://github.com/cameronspears/pria-5">Pria 5</a></b><br>
-A small speaker I designed, 3D printed, measured and tuned at home, over more than 60 versions. <a href="https://github.com/cameronspears/dialed">Dialed</a> and <a href="https://github.com/cameronspears/portfem">portfem</a> are the tuning tools I built along the way.
+A small speaker I designed, 3D printed, measured and tuned at home, over 62 versions. I predicted its bass tuning at 49.6 Hz and measured 49.1. <a href="https://github.com/cameronspears/dialed">Dialed</a> and <a href="https://github.com/cameronspears/portfem">portfem</a> are the tuning tools I built along the way.
 <br><a href="https://github.com/cameronspears/pria-5">Files and build notes</a>
 </td>
 </tr>
@@ -60,12 +60,12 @@ A small speaker I designed, 3D printed, measured and tuned at home, over more th
 <td width="33%" valign="top">
 <a href="https://github.com/cameronspears/headroom"><img src="img/headroom.jpg" alt="Headroom's menu bar panel showing free memory and queued agent jobs"></a>
 <br><b><a href="https://github.com/cameronspears/headroom">Headroom</a></b><br>
-Keeps a 16 GB Mac out of swap while AI agents work. It queues heavy jobs and learns how much memory each one needs.
+Keeps a 16 GB Mac out of swap while AI agents work. It holds extra jobs at the door instead of freezing running ones, and stores identical worktree files once.
 </td>
 <td width="33%" valign="top">
 <a href="https://ground-rules-xi.vercel.app"><img src="img/ground-rules.jpg" alt="Ground Rules title screen with five pixel-art game modes"></a>
 <br><b><a href="https://github.com/cameronspears/ground-rules">Ground Rules</a></b><br>
-A real-time strategy game for the browser. Build a base and fight a computer general on a new map every time. <a href="https://ground-rules-xi.vercel.app">Play it</a>
+A real-time strategy game for the browser. Build a base and fight a computer general who gets no extra money, speed or hidden knowledge. <a href="https://ground-rules-xi.vercel.app">Play it</a>
 </td>
 <td width="33%" valign="top">
 <a href="https://shipped-sand.vercel.app"><img src="img/shipped.jpg" alt="Shipped story slides: 3,197 contributions, busiest month November"></a>
@@ -87,7 +87,7 @@ Turns block models into hand-shaded pixel-art sprites from every angle. <a href=
 <td width="33%" valign="top">
 <a href="https://github.com/cameronspears/gielinor-gains-plugin"><img src="img/gielinor-gains-plugin.jpg" alt="Gielinor Gains Trader in the RuneLite sidebar"></a>
 <br><b><a href="https://github.com/cameronspears/gielinor-gains-plugin">Gielinor Gains for RuneLite</a></b><br>
-Brings the free parts of Gielinor Gains into the game client.
+A trading coach inside the game that never touches the mouse. In review for RuneLite's Plugin Hub.
 </td>
 </tr>
 </table>
