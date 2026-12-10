@@ -25,25 +25,33 @@ Git for many AI agents working on one repo at once. It merges by function, renam
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/cameronspears/headroom"><img src="img/headroom.jpg" alt="Headroom's menu bar panel showing free memory and queued agent jobs"></a>
+<br><b><a href="https://github.com/cameronspears/headroom">Headroom</a></b><br>
+Keeps a 16 GB Mac out of swap while AI agents work. Over 8.5 days it cut what the Mac wrote to swap from 379.7 GB a day to 18.5, 95% less. It holds extra jobs at the door instead of freezing running ones, and stores identical worktree files once.
+<br><a href="https://github.com/cameronspears/headroom">Code</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://acrossfile.com"><img src="img/across.jpg" alt="Across: drop a file here to send it straight to another browser"></a>
 <br><b><a href="https://github.com/cameronspears/across">Across</a></b><br>
 Send a file straight from one browser to another. Say six letters across the room: four of them never leave your browsers, so not even the server can guess the code. No account, nothing stored.
 <br><a href="https://acrossfile.com">Try it</a> · <a href="https://github.com/cameronspears/across">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/latent"><img src="img/latent.jpg" alt="Latent's darkroom: frame 5 of 12 developing in Cuban Neg 400"></a>
 <br><b><a href="https://github.com/cameronspears/latent">Latent</a></b><br>
 Turns a 2014 Sony camera into a film camera: load a film, shoot the roll, develop it later. Its chip can't even divide, so it borrows the camera's own imaging hardware: a photo develops in about 7 seconds, down from 41.
 <br><a href="https://github.com/cameronspears/latent">Code</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://cameronspears.github.io/rubber-band-gp/"><img src="img/rubber-band-gp.jpg" alt="A dropped rubber band turned into a figure-eight race circuit on grass"></a>
 <br><b><a href="https://github.com/cameronspears/rubber-band-gp">Rubber Band GP</a></b><br>
 Drop a rubber band and race the shape it lands in. The band is simulated as real latex and becomes a Formula 1 circuit, with bridges built to highway manuals. Braking from 334 km/h at Monza takes 118 m; Brembo measured 117 on the real car.
 <br><a href="https://cameronspears.github.io/rubber-band-gp/">Play it</a> · <a href="https://github.com/cameronspears/rubber-band-gp">Code</a>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/pria-5"><img src="img/pria-5.jpg" alt="Pria 5, a small white and orange two-way speaker"></a>
 <br><b><a href="https://github.com/cameronspears/pria-5">Pria 5</a></b><br>
@@ -58,11 +66,6 @@ A small speaker I designed, 3D printed, measured and tuned at home, over 62 vers
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/cameronspears/headroom"><img src="img/headroom.jpg" alt="Headroom's menu bar panel showing free memory and queued agent jobs"></a>
-<br><b><a href="https://github.com/cameronspears/headroom">Headroom</a></b><br>
-Keeps a 16 GB Mac out of swap while AI agents work. It holds extra jobs at the door instead of freezing running ones, and stores identical worktree files once.
-</td>
-<td width="33%" valign="top">
 <a href="https://ground-rules-xi.vercel.app"><img src="img/ground-rules.jpg" alt="Ground Rules title screen with five pixel-art game modes"></a>
 <br><b><a href="https://github.com/cameronspears/ground-rules">Ground Rules</a></b><br>
 A real-time strategy game for the browser. Build a base and fight a computer general who gets no extra money, speed or hidden knowledge. <a href="https://ground-rules-xi.vercel.app">Play it</a>
@@ -72,13 +75,13 @@ A real-time strategy game for the browser. Build a base and fight a computer gen
 <br><b><a href="https://github.com/cameronspears/shipped">Shipped</a></b><br>
 Your GitHub year as a story you can share. No sign-up, nothing stored, about 900 lines. <a href="https://shipped-sand.vercel.app">Try it</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/cameronspears/dialed"><img src="img/dialed.jpg" alt="Dialed results: speakers now within plus or minus 0.2 dB"></a>
 <br><b><a href="https://github.com/cameronspears/dialed">Dialed</a></b><br>
 Plug-and-play speaker tuning for Dayton Audio amp boards. Measure, tune and listen in one guided flow.
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://cameronspears.github.io/voxel-sprites/demo/"><img src="img/voxel-sprites.jpg" alt="Pixel-art village sprites made from block models"></a>
 <br><b><a href="https://github.com/cameronspears/voxel-sprites">voxel-sprites</a></b><br>
