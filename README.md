@@ -27,7 +27,7 @@ Git for many AI agents working on one repo at once. It merges by function, renam
 <td width="50%" valign="top">
 <a href="https://github.com/cameronspears/headroom"><img src="img/headroom.jpg" alt="Headroom's menu bar panel showing free memory and queued agent jobs"></a>
 <br><b><a href="https://github.com/cameronspears/headroom">Headroom</a></b><br>
-Keeps a 16 GB Mac out of swap while AI agents work. Over 8.5 days it cut what the Mac wrote to swap from 379.7 GB a day to 18.5, 95% less. It holds extra jobs at the door instead of freezing running ones, and stores identical worktree files once.
+Keeps a 16 GB Mac out of swap while AI agents work. Over 8.8 days it cut what the Mac wrote to swap from 379.7 GB a day to 17.7, 95% less. It holds extra jobs at the door instead of freezing running ones, and stores identical worktree files once.
 <br><a href="https://github.com/cameronspears/headroom">Code</a>
 </td>
 <td width="50%" valign="top">
