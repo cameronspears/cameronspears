@@ -1,6 +1,5 @@
 {
   "user": "cameronspears",
-  "ssim_threshold": 0.985,
   "intro": [
     "### Hi, I'm Cameron",
     "",
@@ -15,93 +14,55 @@
       "id": "gielinor-gains",
       "title": "Gielinor Gains",
       "url": "https://www.gielinorgains.com",
-      "blurb": "A trading tool for Old School RuneScape that I build and run on my own. About 250 people paid for it before I made it free. It grades its own odds against players' real trades: on 410 unseen trades, it predicted a 38% win rate, and 42% made money. I write up every test, including the ideas that didn't work, on its <a href=\"https://www.gielinorgains.com/research\">research</a> page.",
+      "blurb": "A trading tool for Old School RuneScape that I build and run on my own. About 250 people paid for it before I made it free. It grades its own odds against players' real trades: on 410 unseen trades, it predicted a 38% win rate, and 42% made money. I write up every test, including the ideas that didn't work, on its [research](https://www.gielinorgains.com/research) page.",
       "links": [
         ["Try it", "https://www.gielinorgains.com"],
         ["RuneLite plugin", "https://github.com/cameronspears/gielinor-gains-plugin"]
-      ],
-      "alt": "Gielinor Gains: today's best Grand Exchange flips with expected profit and chance",
-      "image": {
-        "shot": {
-          "url": "https://www.gielinorgains.com",
-          "size": [1000, 800],
-          "scale": 2,
-          "wait": 6000,
-          "click": ["Decline"],
-          "clip": [0, 66, 1000, 667]
-        }
-      }
+      ]
     },
     {
       "id": "kempt",
       "repo": "kempt",
       "title": "kempt",
-      "blurb": "Git for many AI agents working on one repo at once. It merges by function, renames safely, and lands work in batches. With 48 Claude Code agents, it took 76% fewer turns than plain git. On 14,864 merge cases it made 1 quiet mistake, while Mergiraf made 74 and Weave made 265.",
-      "alt": "Chart: agent turns to land every task. At 48 agents, plain git takes 969 turns and kempt takes 228.",
-      "image": { "readme_img": true }
+      "blurb": "Git for many AI agents working on one repo at once. It merges by function, renames safely, and lands work in batches. With 48 Claude Code agents, it took 76% fewer turns than plain git. On 14,864 merge cases it made 1 quiet mistake, while Mergiraf made 74 and Weave made 265."
     },
     {
       "id": "headroom",
       "repo": "headroom",
       "title": "Headroom",
-      "blurb": "Keeps a 16 GB Mac out of swap while AI agents work. Over 8.8 days it cut what the Mac wrote to swap from 379.7 GB a day to 17.7 GB a day, down 95%. It queues extra jobs instead of freezing running ones, and stores identical worktree files once.",
-      "alt": "Headroom's menu bar panel showing free memory and queued agent jobs",
-      "image": { "readme_img": true }
+      "blurb": "Keeps a 16 GB Mac out of swap while AI agents work. Over 8.8 days it cut what the Mac wrote to swap from 379.7 GB a day to 17.7 GB a day, down 95%. It queues extra jobs instead of freezing running ones, and stores identical worktree files once."
     },
     {
       "id": "across",
       "repo": "across",
       "title": "Across",
-      "blurb": "Send a file straight from one browser to another. Say six letters across the room: four of them never leave your browsers, so not even the server can guess the code. No account, nothing stored.",
-      "alt": "Across: drop a file here to send it straight to another browser",
-      "image": {
-        "shot": {
-          "url": "https://acrossfile.com",
-          "size": [1200, 800],
-          "scale": 2,
-          "wait": 3000
-        }
-      }
+      "blurb": "Send a file straight from one browser to another. Say six letters across the room: four of them never leave your browsers, so not even the server can guess the code. No account, nothing stored."
     },
     {
       "id": "latent",
       "repo": "latent",
       "title": "Latent",
-      "blurb": "Turns a 2014 Sony camera into a film camera: load a roll, shoot it, and develop it later. The camera's chip can't even divide, so Latent borrows its imaging hardware. A photo develops in about 7 seconds, down from 41 seconds.",
-      "alt": "Latent's darkroom: frame 5 of 12 developing in Cuban Neg 400",
-      "image": { "readme_img": true }
+      "blurb": "Turns a 2014 Sony camera into a film camera: load a roll, shoot it, and develop it later. The camera's chip can't even divide, so Latent borrows its imaging hardware. A photo develops in about 7 seconds, down from 41 seconds."
     },
     {
       "id": "rubber-band-gp",
       "repo": "rubber-band-gp",
       "title": "Rubber Band GP",
       "blurb": "Drop a rubber band and race the shape it lands in. It simulates real latex and turns it into a Formula 1 circuit, with bridges built to highway standards. Braking from 334 km/h at Monza takes 118 m; Brembo measured 117 m on the real car.",
-      "alt": "A dropped rubber band turned into a figure-eight race circuit on grass",
-      "image": { "readme_img": true }
+      "try_label": "Play it"
     },
     {
       "id": "pria-5",
       "repo": "pria-5",
       "title": "Pria 5",
-      "blurb": "A small speaker I designed, 3D printed, measured, and tuned at home, over 62 versions. I predicted its bass tuning at 49.6 Hz and measured 49.1 Hz. I also built <a href=\"https://github.com/cameronspears/dialed\">Dialed</a> and <a href=\"https://github.com/cameronspears/portfem\">portfem</a> to tune it.",
-      "code_label": "Files and build notes",
-      "alt": "Pria 5, a compact two-way speaker designed and 3D printed at home",
-      "image": { "readme_img": true }
+      "blurb": "A small speaker I designed, 3D printed, measured, and tuned at home, over 62 versions. I predicted its bass tuning at 49.6 Hz and measured 49.1 Hz. I also built [Dialed](https://github.com/cameronspears/dialed) and [portfem](https://github.com/cameronspears/portfem) to tune it.",
+      "code_label": "Files and build notes"
     },
     {
       "id": "spears-sans",
       "repo": "spears-sans",
       "title": "Spears Sans",
-      "blurb": "An open-source UI typeface that won't let you mix up 1 and l, or 0 and O. Sharp Swiss geometry with distinct look-alike letters. 4 weights in 31.4 KB.",
-      "alt": "Spears Sans typeface specimen showing sharp geometry and hyperlegible characters",
-      "image": {
-        "shot": {
-          "url": "https://cameronspears.github.io/spears-sans/",
-          "size": [1200, 800],
-          "scale": 2,
-          "wait": 3000
-        }
-      }
+      "blurb": "An open-source UI typeface that won't let you mix up 1 and l, or 0 and O. Sharp Swiss geometry with distinct look-alike letters. 4 weights in 31.4 KB."
     }
   ],
   "more": [
@@ -110,64 +71,33 @@
       "repo": "ground-rules",
       "title": "Ground Rules",
       "blurb": "A real-time strategy game for the browser. Build a base and fight a computer general who gets no extra money, speed, or hidden knowledge.",
-      "try_label": "Play it",
-      "alt": "Ground Rules title screen with five pixel-art game modes",
-      "image": {
-        "shot": {
-          "url": "https://ground-rules-xi.vercel.app",
-          "size": [1200, 800],
-          "scale": 2,
-          "wait": 4000
-        }
-      }
+      "try_label": "Play it"
     },
     {
       "id": "shipped",
       "repo": "shipped",
       "title": "Shipped",
       "blurb": "Your GitHub year as a story you can share. No sign-up, nothing stored, about 900 lines.",
-      "try_label": "Try it",
-      "alt": "Shipped: your GitHub year as a shareable story",
-      "image": {
-        "shot": {
-          "url": "https://shipped-sand.vercel.app",
-          "size": [1200, 800],
-          "scale": 2,
-          "wait": 3000
-        }
-      }
+      "try_label": "Try it"
     },
     {
       "id": "dialed",
       "repo": "dialed",
       "title": "Dialed",
-      "blurb": "Automatic speaker tuning for Dayton Audio amp boards. Measure, tune, and listen in one place.",
-      "alt": "Dialed results: speakers now within plus or minus 0.2 dB",
-      "image": { "readme_img": true }
+      "blurb": "Automatic speaker tuning for Dayton Audio amp boards. Measure, tune, and listen in one place."
     },
     {
       "id": "voxel-sprites",
       "repo": "voxel-sprites",
       "title": "voxel-sprites",
       "blurb": "Turns block models into hand-shaded pixel-art sprites from every angle.",
-      "try_label": "Demo",
-      "alt": "Pixel-art village sprites made from block models",
-      "image": {
-        "shot": {
-          "url": "https://cameronspears.github.io/voxel-sprites/demo/",
-          "size": [1200, 800],
-          "scale": 2,
-          "wait": 3000
-        }
-      }
+      "try_label": "Demo"
     },
     {
       "id": "gielinor-gains-plugin",
       "repo": "gielinor-gains-plugin",
       "title": "Gielinor Gains for RuneLite",
-      "blurb": "A trading coach inside the game that never touches the mouse. In review for RuneLite's Plugin Hub.",
-      "alt": "Gielinor Gains Trader in the RuneLite sidebar",
-      "image": { "readme_img": true }
+      "blurb": "A trading coach inside the game that never touches the mouse. In review for RuneLite's Plugin Hub."
     }
   ],
   "small_packages": [

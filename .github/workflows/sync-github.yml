@@ -1,4 +1,4 @@
-name: Sync GitHub Profile & Screenshots
+name: Sync GitHub Profile
 
 on:
   schedule:
@@ -15,37 +15,29 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v4
 
-      - name: Install ImageMagick for SSIM perceptual diffing
-        run: sudo apt-get update && sudo apt-get install -y imagemagick
-
-      - name: Set up Python & Node
+      - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
 
-      - name: Run SSIM-gated profile sync
+      - name: Rebuild profile README from live GitHub metadata
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 github-sync/sync.py --out . --baseline-dir img
+        run: python3 github-sync/sync.py --out .
 
       - name: Audit freshness score
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python3 github-sync/audit.py --user cameronspears --local-profile .
+        run: python3 github-sync/audit.py --user cameronspears --local-profile .
 
-      - name: Commit and push only if README or SSIM-verified images changed
+      - name: Commit and push if README changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md img/
+          git add README.md
           if git diff --cached --quiet; then
-            echo "No meaningful visual or text changes detected."
+            echo "No changes detected."
           else
-            git commit -m "chore: auto-sync GitHub profile & SSIM-verified screenshots [skip ci]"
+            git commit -m "chore: auto-sync GitHub profile [skip ci]"
             git push
           fi
