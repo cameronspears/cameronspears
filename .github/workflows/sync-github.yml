@@ -1,0 +1,51 @@
+name: Sync GitHub Profile & Screenshots
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Every Monday at 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Install ImageMagick for SSIM perceptual diffing
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+
+      - name: Set up Python & Node
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run SSIM-gated profile sync
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 github-sync/sync.py --out . --baseline-dir img
+
+      - name: Audit freshness score
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 github-sync/audit.py --user cameronspears --local-profile .
+
+      - name: Commit and push only if README or SSIM-verified images changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md img/
+          if git diff --cached --quiet; then
+            echo "No meaningful visual or text changes detected."
+          else
+            git commit -m "chore: auto-sync GitHub profile & SSIM-verified screenshots [skip ci]"
+            git push
+          fi
