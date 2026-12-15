@@ -39,6 +39,7 @@ Tested tools I pulled out of my own projects. Each has a demo you can try in the
 
 #### Also
 
+- **[pria-speaker](https://github.com/cameronspears/pria-speaker)** — A compact two-way speaker I designed, 3D printed, measured and tuned at home.
 - **[spears-system](https://github.com/cameronspears/spears-system)** — Opinionated anti-SaaS design system: Glacier x Paul Tol tokens, Spears Sans, agent-ready DESIGN.md & SKILL.md, WCAG + APCA verifier.
 - **[claude-skills](https://github.com/cameronspears/claude-skills)** — Claude Code skills that hold their work to a high bar: ship takes one task from idea to live site on its own.
 - **[claude-md](https://github.com/cameronspears/claude-md)** — A global CLAUDE.md that makes Claude Code aim for 100x, research before it builds, and prove results with numbers. A/B tested in 24 real sessions.
