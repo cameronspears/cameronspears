@@ -149,9 +149,7 @@ def audit(user: str, local_profile: Path | None = None, check_http: bool = True)
                             "detail": f"Profile image returned HTTP {code}: {rel}",
                         })
 
-    # 3. Unlisted public repos (public non-fork repos with a description not mentioned in profile README)
-    profile_lower = profile_readme.lower()
-    unlisted = []
+    # 3. Check descriptions independently of the featured projects.
     for r in public_repos:
         name = r["name"]
         if name.lower() == user.lower():
@@ -162,15 +160,6 @@ def audit(user: str, local_profile: Path | None = None, check_http: bool = True)
                 "kind": "missing_description",
                 "target": name,
                 "detail": "Public repo has no GitHub About description",
-            })
-            continue
-        if f"/{name.lower()}" not in profile_lower:
-            unlisted.append(name)
-            issues.append({
-                "severity": "medium",
-                "kind": "unlisted_repo",
-                "target": name,
-                "detail": f"Public repo '{name}' is missing from your GitHub profile README",
             })
 
     # 4. Code-vs-README lag across public repos (READU commit filter)
