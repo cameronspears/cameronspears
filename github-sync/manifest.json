@@ -11,7 +11,7 @@
     },
     {
       "title": "Rubber Band GP",
-      "url": "https://cameronspears.github.io/rubber-band-gp/",
+      "url": "https://cameronspears.com/rubber-band-gp/",
       "blurb": "turns a falling rubber band into a racetrack. Wherever the band crosses itself, you get a bridge."
     },
     {
@@ -35,5 +35,5 @@
       "blurb": "is a two-way speaker I designed, 3D printed, and tuned at home."
     }
   ],
-  "footer": "[My website](https://cameronspears.com) · [Spears Sans, my typeface](https://cameronspears.github.io/spears-sans/)"
+  "footer": "[My website](https://cameronspears.com) · [Spears Sans, my typeface](https://cameronspears.com/spears-sans/)"
 }
